@@ -1,0 +1,5 @@
+Hello
+Welcome to Python
+File handling
+Thank you
+Goodbye

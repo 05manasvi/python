@@ -10,6 +10,8 @@ class Student:
         self.set_marks(marks)
 
         # Q7: Store admission date
+
+        
         self.admission_date = datetime.now()
 
     # Q3: Getter for marks

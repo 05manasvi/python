@@ -11,6 +11,8 @@ def is_anagram(s, t):
     return all(x == 0 for x in count)
 
 
+
+
 # Example
 s = "anagram"
 t = "nagaram"

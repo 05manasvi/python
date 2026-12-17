@@ -8,9 +8,7 @@ data = {
 }
 
 df = pd.DataFrame(data, index=["day1", "day2", "day3"])
-
 print(df)
-
 # Calculate revenue
 df["revenue"] = df["Quantity"] * df["price"]
 

@@ -9,3 +9,4 @@ print(arr)
 
 print("Rows and Columns:", arr.shape)
 print("Dimensions:", arr.ndim)
+

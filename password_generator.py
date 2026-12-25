@@ -10,6 +10,8 @@ def generate_password(length):
 def main():
     print("===== PASSWORD GENERATOR =====")
 
+
+
     try:
         length = int(input("Enter password length: "))
 
